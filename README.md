@@ -99,3 +99,8 @@ These folders are portfolio showcases. Full local build bundles include generate
 ## New analytics project showcase — 23 November 2026
 
 - [Project 10 — E-Commerce Delivery SLA & Late Shipment Analytics](projects/ecommerce-delivery-sla-late-shipment-analytics/README.md): 24,000 synthetic order records analyzed with Python, SQL/SQLite, Excel and Power BI-ready DAX/M assets. Includes carrier and city SLA scorecards, premium-service analysis, late-order financial exposure, reproducible QA and executive findings. Native .pbix and hosted deployment are not claimed.
+
+
+## New analytics project showcase — 30 November 2026
+
+- [Project 11 — Accounts Receivable & Cash Collection Optimization](projects/accounts-receivable-cash-collection-optimization/README.md): synthetic finance/working-capital scenario with 18,000 invoices, aging and overdue exposure analysis, customer prioritization, dispute analysis, Python QA, SQL/SQLite, Excel, Power BI DAX/M assets and an executive HTML report. Native .pbix and hosted deployment are not claimed.
