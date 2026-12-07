@@ -104,3 +104,8 @@ These folders are portfolio showcases. Full local build bundles include generate
 ## New analytics project showcase — 30 November 2026
 
 - [Project 11 — Accounts Receivable & Cash Collection Optimization](projects/accounts-receivable-cash-collection-optimization/README.md): synthetic finance/working-capital scenario with 18,000 invoices, aging and overdue exposure analysis, customer prioritization, dispute analysis, Python QA, SQL/SQLite, Excel, Power BI DAX/M assets and an executive HTML report. Native .pbix and hosted deployment are not claimed.
+
+
+## New analytics project showcase — 7 December 2026
+
+- [Project 12 — Workforce Capacity, Absence & Overtime Analytics](projects/workforce-capacity-absence-overtime-analytics/README.md): synthetic 480-employee, 54,515 valid employee-date shift dataset covering July–November 2026. Combines Python cleaning/QA, SQL/SQLite, an Excel workbook, Power BI DAX/model assets and an executive dashboard preview. Includes absence, overtime, modeled premium cost and capacity-gap analysis. Native .pbix and real workforce data are not claimed.
